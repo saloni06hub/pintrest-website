@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F9F7F2" />
+    <title>VAELO Admin</title>
+    <link rel="icon" href="/logo.jpeg" type="image/jpeg" />
+    <link rel="apple-touch-icon" href="/logo.jpeg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+    <script defer src="/assets/admin.js"></script>
+    <style>
+      .admin-wrap{max-width:1100px;margin:20px auto 90px;padding:0 20px}
+      .admin-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+      .admin-top a{border:1px solid rgba(35,37,35,.14);padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.55);letter-spacing:.10em;text-transform:uppercase;font-size:13px}
+      .panel{margin-top:18px;border:1px solid rgba(35,37,35,.12);border-radius:22px;background:rgba(255,255,255,.55);box-shadow:0 14px 50px rgba(0,0,0,.08);overflow:hidden}
+      .panel-h{padding:16px 18px;border-bottom:1px solid rgba(35,37,35,.10);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+      .panel-b{padding:16px 18px}
+      label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.78;margin:10px 0 6px}
+      input,textarea{width:100%;padding:12px 12px;border-radius:14px;border:1px solid rgba(35,37,35,.14);background:rgba(249,247,242,.75);font:inherit}
+      textarea{min-height:90px;resize:vertical}
+      .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+      .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+      .btn-danger{background:rgba(180,60,60,.16);border-color:rgba(180,60,60,.25)}
+      .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+      .item{border:1px solid rgba(35,37,35,.12);border-radius:18px;background:rgba(255,255,255,.55);overflow:hidden}
+      .item img{width:100%;height:210px;object-fit:cover;display:block}
+      .item .meta{padding:12px 12px 14px}
+      .item .meta strong{display:block;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin-bottom:6px}
+      .small{font-size:13px;opacity:.82;line-height:1.5}
+      @media (max-width:860px){.row{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <a class="brand-link" href="/" aria-label="Back to gallery">
+          <img class="brand-mark" src="/logo.jpeg" alt="VAELO logo" />
+          <div class="brand-type">
+            <div class="brand-name">VAELO</div>
+            <div class="brand-by">Admin</div>
+          </div>
+        </a>
+      </div>
+      <nav class="nav" aria-label="Admin">
+        <a href="#upload">Upload</a>
+        <a href="#manage">Manage</a>
+      </nav>
+    </header>
+
+    <main class="admin-wrap">
+      <div class="admin-top">
+        <div>
+          <h1 style="font-family:'Cormorant Garamond',Georgia,serif;letter-spacing:.06em;margin:0">Owner Dashboard</h1>
+          <div class="small">Protected route. Upload new photos, edit descriptions/metadata, and delete images.</div>
+        </div>
+        <a href="/">View site</a>
+      </div>
+
+      <section class="panel" id="upload">
+        <div class="panel-h">
+          <div style="letter-spacing:.10em;text-transform:uppercase;font-size:13px">Upload a new image</div>
+          <button class="btn" id="rescanBtn" type="button">Rescan /photos</button>
+        </div>
+        <div class="panel-b">
+          <form id="uploadForm">
+            <label for="photo">Image file</label>
+            <input id="photo" name="photo" type="file" accept="image/*" required />
+
+            <div class="row">
+              <div>
+                <label for="title">Title</label>
+                <input id="title" name="title" type="text" placeholder="Moss & Light" />
+              </div>
+              <div>
+                <label for="tags">Tags (comma-separated)</label>
+                <input id="tags" name="tags" type="text" placeholder="nature, calm, forest" />
+              </div>
+            </div>
+
+            <label for="description">Description</label>
+            <textarea id="description" name="description" placeholder="A short note about the shot..."></textarea>
+
+            <div class="actions">
+              <button class="btn" type="submit">Upload</button>
+              <span class="small" id="status"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="panel" id="manage">
+        <div class="panel-h">
+          <div style="letter-spacing:.10em;text-transform:uppercase;font-size:13px">Manage grid</div>
+          <button class="btn btn-ghost" id="refreshBtn" type="button">Refresh</button>
+        </div>
+        <div class="panel-b">
+          <div class="list" id="list"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

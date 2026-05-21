@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="theme-color" content="#F9F7F2" />
+		<title>VAELO — Travel</title>
+		<meta name="description" content="VAELO — curated travel photography." />
+		<link rel="icon" href="/logo.jpeg" type="image/jpeg" />
+		<link rel="apple-touch-icon" href="/logo.jpeg" />
+		<link rel="manifest" href="/site.webmanifest" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+		<link rel="stylesheet" href="/assets/styles.css" />
+		<script defer src="/assets/app.js"></script>
+	</head>
+	<body data-category="travel">
+		<header class="site-header">
+			<div class="top-row">
+				<div class="brand">
+					<a class="brand-link" href="/" aria-label="VAELO Home">
+						<img class="brand-mark" src="/logo.jpeg" alt="VAELO logo" />
+						<div class="brand-type">
+							<div class="brand-name">VAELO</div>
+							<div class="brand-by">by anyaVista</div>
+						</div>
+					</a>
+				</div>
+
+				<form class="search top-search" id="searchForm" role="search" aria-label="Search photos">
+					<div class="search-box">
+						<span class="search-ico" aria-hidden="true">⌕</span>
+						<label class="sr-only" for="searchInput">Search</label>
+						<input id="searchInput" type="search" placeholder="Search photos (tags, camera, ISO...)" autocomplete="off" />
+						<button class="search-clear" id="searchClear" type="button" aria-label="Clear search">×</button>
+						<button class="search-btn" type="submit">Search</button>
+					</div>
+					<div class="search-extras">
+						<div class="chips" id="chips" aria-label="Quick filters"></div>
+						<div class="suggestions" id="suggestions" role="listbox" aria-label="Suggestions" hidden></div>
+					</div>
+					<div class="search-meta" id="searchMeta" aria-live="polite"></div>
+				</form>
+
+				<nav class="nav" aria-label="Primary">
+					<a href="/index.html#gallery">Explore</a>
+					<a href="/index.html#about">About</a>
+					<a href="/index.html#downloads">Download</a>
+				</nav>
+
+				<div class="header-actions" aria-label="Viewer actions">
+					<button class="pill" id="savedToggle" type="button" aria-pressed="false">Saved</button>
+					<button class="pill pill-dark" id="authOpen" type="button">Log in</button>
+					<div class="user" id="userBox" hidden>
+						<span class="user-email" id="userEmail"></span>
+						<button class="pill" id="logoutBtn" type="button">Log out</button>
+					</div>
+				</div>
+			</div>
+
+			<div class="header-divider" aria-hidden="true"></div>
+			<div class="header-quote" aria-live="polite">
+				<span class="quote-mark" aria-hidden="true">“</span>
+				<span class="quote-text" id="quoteText">Light turns moments into keepsakes.</span>
+				<span class="quote-mark" aria-hidden="true">”</span>
+				<span class="quote-author" id="quoteAuthor">— VAELO</span>
+			</div>
+		</header>
+
+		<main class="page">
+			<section class="hero" id="top">
+				<div class="hero-inner">
+					<h1>Travel</h1>
+					<p>Journeys, horizons, and fleeting views gathered into a travel story.</p>
+				</div>
+			</section>
+
+			<section class="filmstrip" aria-label="Quick Browse">
+				<div class="filmstrip-head">
+					<h2>More photos</h2>
+					<div class="filmstrip-hint">Scroll sideways for more</div>
+				</div>
+				<div class="strip" id="strip" role="list"></div>
+			</section>
+
+			<section class="gallery" id="gallery" aria-label="Photo Gallery">
+				<div class="gallery-layout">
+					<aside class="gallery-sidebar" aria-label="Photo categories">
+						<div class="category-back">
+							<a class="category-back-link" href="/index.html#gallery">
+								<span class="category-back-arrow">←</span>
+								<span class="category-back-text">Back to home</span>
+							</a>
+						</div>
+						<h2 class="sidebar-title">Categories</h2>
+						<p class="sidebar-caption">Browse by mood and setting.</p>
+						<nav class="sidebar-nav">
+							<a class="sidebar-link" href="/nature.html">Nature</a>
+							<a class="sidebar-link" href="/urban.html">Urban</a>
+							<a class="sidebar-link" href="/travel.html">Travel</a>
+							<a class="sidebar-link" href="/minimal.html">Minimal</a>
+						</nav>
+					</aside>
+
+					<div class="gallery-main">
+						<div class="grid" id="grid" aria-live="polite"></div>
+						<div class="sentinel" id="sentinel" aria-hidden="true">
+							<div class="spinner" title="Loading"></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="about" id="about">
+				<h2>About</h2>
+				<p>VAELO is a portfolio by anyaVista. Each image opens with high-resolution details and can be downloaded.</p>
+			</section>
+
+			<section class="downloads" id="downloads">
+				<h2>Downloads</h2>
+				<p>
+					Click any photo to view details, then use <span class="kbd">Download</span>.
+				</p>
+			</section>
+		</main>
+
+		<footer class="footer">
+			<div class="footer-inner">
+				<div class="footer-left">© <span id="year"></span> VAELO — by anyaVista</div>
+				<div class="footer-right">
+					<a href="https://instagram.com/anyavista_" target="_blank" rel="noopener noreferrer">Instagram: anyavista_</a>
+					<span class="dot">•</span>
+					<a href="#" aria-disabled="true" title="Coming soon">Facebook (soon)</a>
+				</div>
+			</div>
+		</footer>
+
+		<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+			<div class="modal-backdrop" id="modalBackdrop"></div>
+			<div class="modal-panel" role="document">
+				<button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+
+				<div class="modal-body">
+					<div class="modal-media">
+						<img id="modalImg" alt="Selected photograph" />
+					</div>
+					<div class="modal-meta">
+						<h3 id="modalTitle">—</h3>
+						<p class="modal-desc" id="modalDesc"></p>
+
+						<dl class="meta-grid" id="metaGrid"></dl>
+
+						<div class="modal-actions">
+							<button class="btn btn-ghost" id="saveBtn" type="button">Save</button>
+							<a class="btn" id="downloadBtn" href="#" download>Download</a>
+							<a class="btn btn-ghost" id="openOriginal" href="#" target="_blank" rel="noopener noreferrer">Open image</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="auth" id="authModal" aria-hidden="true" role="dialog" aria-modal="true">
+			<div class="auth-backdrop" id="authBackdrop"></div>
+			<div class="auth-panel" role="document">
+				<button class="modal-close" id="authClose" type="button" aria-label="Close">×</button>
+				<h3 class="auth-title">Welcome to VAELO</h3>
+				<p class="auth-sub">Log in to save your favorite photos.</p>
+
+				<div class="auth-tabs" role="tablist" aria-label="Login or register">
+					<button class="tab is-active" id="tabLogin" type="button" role="tab" aria-selected="true">Log in</button>
+					<button class="tab" id="tabRegister" type="button" role="tab" aria-selected="false">Create account</button>
+				</div>
+
+				<form class="auth-form" id="loginForm">
+					<label class="auth-label" for="loginEmail">Email</label>
+					<input class="auth-input" id="loginEmail" type="email" autocomplete="email" required />
+					<label class="auth-label" for="loginPassword">Password</label>
+					<input class="auth-input" id="loginPassword" type="password" autocomplete="current-password" required />
+					<button class="auth-primary" type="submit">Log in</button>
+				</form>
+
+				<form class="auth-form" id="registerForm" hidden>
+					<label class="auth-label" for="regEmail">Email</label>
+					<input class="auth-input" id="regEmail" type="email" autocomplete="email" required />
+					<label class="auth-label" for="regPassword">Password</label>
+					<input class="auth-input" id="regPassword" type="password" autocomplete="new-password" required />
+					<div class="auth-hint">Minimum 6 characters.</div>
+					<button class="auth-primary" type="submit">Create account</button>
+				</form>
+
+				<div class="auth-status" id="authStatus" aria-live="polite"></div>
+			</div>
+		</div>
+	</body>
+</html>
+

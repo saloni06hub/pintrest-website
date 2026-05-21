@@ -1,0 +1,219 @@
+{
+  "photos": [
+    {
+      "id": "f691ad60de3fa61ea066a433",
+      "src": "/photos/9.jpeg",
+      "filename": "9.jpeg",
+      "storage": "photos",
+      "title": "9",
+      "description": "",
+      "tags": [],
+      "exif": {},
+      "createdAt": "2026-02-03T14:39:57.164Z"
+    },
+    {
+      "id": "6bc98413960340bf9bfe32a3",
+      "src": "/photos/8.jpeg",
+      "filename": "8.jpeg",
+      "storage": "photos",
+      "title": "8",
+      "description": "",
+      "tags": [],
+      "exif": {},
+      "createdAt": "2026-02-03T14:39:57.163Z"
+    },
+    {
+      "id": "2c0fc65dcd4124320580c1eb",
+      "src": "/photos/7.jpg",
+      "filename": "7.jpg",
+      "storage": "photos",
+      "title": "7",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 16",
+        "lensModel": "iPhone 16 back dual wide camera 5.96mm f/1.6",
+        "iso": 50,
+        "aperture": "f/1.6",
+        "shutterSpeed": "1/4065s",
+        "focalLength": "6mm",
+        "capturedAt": "2026-01-28T09:41:39.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.162Z"
+    },
+    {
+      "id": "366e288715035414f14dbb19",
+      "src": "/photos/6.jpg",
+      "filename": "6.jpg",
+      "storage": "photos",
+      "title": "6",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 16",
+        "lensModel": "iPhone 16 back dual wide camera 5.96mm f/1.6",
+        "iso": 64,
+        "aperture": "f/1.6",
+        "shutterSpeed": "1/5814s",
+        "focalLength": "6mm",
+        "capturedAt": "2026-01-28T06:50:52.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.162Z"
+    },
+    {
+      "id": "a7fbcfa2829ccff2f30b4dcd",
+      "src": "/photos/5.jpg",
+      "filename": "5.jpg",
+      "storage": "photos",
+      "title": "5",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 14 Plus",
+        "lensModel": "iPhone 14 Plus back dual wide camera 1.54mm f/2.4",
+        "iso": 32,
+        "aperture": "f/2.4",
+        "shutterSpeed": "1/1193s",
+        "focalLength": "2mm",
+        "capturedAt": "2026-01-28T07:19:15.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.161Z"
+    },
+    {
+      "id": "1b4a72097c895025cf123c22",
+      "src": "/photos/4.jpg",
+      "filename": "4.jpg",
+      "storage": "photos",
+      "title": "4",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 14 Plus",
+        "lensModel": "iPhone 14 Plus back dual wide camera 5.7mm f/1.5",
+        "iso": 50,
+        "aperture": "f/1.5",
+        "shutterSpeed": "1/448s",
+        "focalLength": "6mm",
+        "capturedAt": "2026-01-29T11:16:50.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.160Z"
+    },
+    {
+      "id": "23dc3d729f9c09bee017f8a8",
+      "src": "/photos/3.jpg",
+      "filename": "3.jpg",
+      "storage": "photos",
+      "title": "3",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 16",
+        "lensModel": "iPhone 16 back dual wide camera 5.96mm f/1.6",
+        "iso": 32,
+        "aperture": "f/1.6",
+        "shutterSpeed": "1/772s",
+        "focalLength": "6mm",
+        "capturedAt": "2026-01-29T11:15:04.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.159Z"
+    },
+    {
+      "id": "96ad6251fcec0c3132ae482c",
+      "src": "/photos/2.jpg",
+      "filename": "2.jpg",
+      "storage": "photos",
+      "title": "2",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 16",
+        "lensModel": "iPhone 16 back dual wide camera 2.22mm f/2.2",
+        "iso": 64,
+        "aperture": "f/2.2",
+        "shutterSpeed": "1/3906s",
+        "focalLength": "2mm",
+        "capturedAt": "2026-01-28T07:27:14.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.158Z"
+    },
+    {
+      "id": "39f3975dd1849523f19fdf36",
+      "src": "/photos/13.jpeg",
+      "filename": "13.jpeg",
+      "storage": "photos",
+      "title": "13",
+      "description": "",
+      "tags": [],
+      "exif": {},
+      "createdAt": "2026-02-03T14:39:57.158Z"
+    },
+    {
+      "id": "16c31f0a89bed31fe9b7b297",
+      "src": "/photos/12.jpeg",
+      "filename": "12.jpeg",
+      "storage": "photos",
+      "title": "12",
+      "description": "",
+      "tags": [],
+      "exif": {},
+      "createdAt": "2026-02-03T14:39:57.157Z"
+    },
+    {
+      "id": "cb07b2d1bf4f9981675c8ddd",
+      "src": "/photos/11.jpeg",
+      "filename": "11.jpeg",
+      "storage": "photos",
+      "title": "11",
+      "description": "",
+      "tags": [],
+      "exif": {},
+      "createdAt": "2026-02-03T14:39:57.157Z"
+    },
+    {
+      "id": "9720dd48780406a5981d1bfe",
+      "src": "/photos/10.jpg",
+      "filename": "10.jpg",
+      "storage": "photos",
+      "title": "10",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 16",
+        "lensModel": "iPhone 16 back dual wide camera 5.96mm f/1.6",
+        "iso": 64,
+        "aperture": "f/1.6",
+        "shutterSpeed": "1/5814s",
+        "focalLength": "6mm",
+        "capturedAt": "2026-01-28T06:50:52.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.156Z"
+    },
+    {
+      "id": "06cff5cdb29fbd140702103f",
+      "src": "/photos/1.jpg",
+      "filename": "1.jpg",
+      "storage": "photos",
+      "title": "1",
+      "description": "",
+      "tags": [],
+      "exif": {
+        "cameraMake": "Apple",
+        "cameraModel": "iPhone 14 Plus",
+        "lensModel": "iPhone 14 Plus back dual wide camera 5.7mm f/1.5",
+        "iso": 50,
+        "aperture": "f/1.5",
+        "shutterSpeed": "1/7463s",
+        "focalLength": "6mm",
+        "capturedAt": "2026-01-28T07:09:37.000Z"
+      },
+      "createdAt": "2026-02-03T14:39:57.155Z"
+    }
+  ]
+}
